@@ -4,13 +4,12 @@ Here are some methods for handling sparse matrices.
 1. What are the right-looking and left-looking methods for LU decomposition?
 * LU decomposition
 > 我們將一個 A矩陣，分解成下三角矩陣(L)和上三角矩陣(U)的乘積，這件事一定做的到，因為其實這是在考慮一個有 (n^2)個限制條件，(n^2+n)個未知數的問題。我們有 (n^2+n)個未知數，但只有 (n^2)個限制條件，所以我們可以假設其中某n個元素為特定值，以求出其它位置的值。
-
+* Right-Looking Algorithm(Gaussian Elimination)
+`https://www.netlib.org/utk/papers/outofcore/node3.html`
 
 Left-Looking Algorithm
 https://www.netlib.org/utk/papers/outofcore/node4.html
 
-Right-Looking Algorithm(Gaussian Elimination)
-https://www.netlib.org/utk/papers/outofcore/node3.html
 
 2. 為什麼解矩陣需要做 pivoting？
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
