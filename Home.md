@@ -11,7 +11,7 @@ https://www.netlib.org/utk/papers/outofcore/node3.html
 https://www.netlib.org/utk/papers/outofcore/node4.html
 
 * Reference
-1. https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
+> 1. https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
 
 
 2. 為什麼解矩陣需要做 pivoting？
