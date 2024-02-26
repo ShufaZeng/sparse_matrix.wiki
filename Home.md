@@ -2,6 +2,7 @@ Welcome to the sparse_matrix wiki!
 Here are some methods for handling sparse matrices.
 
 1. What are the right-looking and left-looking methods for LU decomposition?
+
 *LU decomposition
  當我們要將一個 A矩陣，分解成下三角矩陣(L)和上三角矩陣(U)的乘積時(這件事一定做的到)，
  因為我們其實在考慮一個有n^2個限制條件，有n^2+n個未知數的問題。
