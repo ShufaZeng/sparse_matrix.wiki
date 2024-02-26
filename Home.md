@@ -7,7 +7,7 @@ Here are some methods for handling sparse matrices.
 * Right-Looking Algorithm(類似 Gaussian Elimination)
 https://www.netlib.org/utk/papers/outofcore/node3.html
 > 每次處理 L的一行(column)和 U所對應的一列(row)。如果在處理時，將 L的對角線元素假設為1，這樣的方法稱為 Doolittle's factorization.
-> > Note: 
+> > Note: [Theorem] If Gaussian elimination can be performed on the linear system Ax=b without row interchanges, then the matrix A can be factored into A=LU.
 * Left-Looking Algorithm
 https://www.netlib.org/utk/papers/outofcore/node4.html
 > 每次處理 U的一行(column)和 L所對應的一行(column)。如果在處理時，將 U的對角線元素假設為1，這樣的方法稱為 Crout's factorization.
