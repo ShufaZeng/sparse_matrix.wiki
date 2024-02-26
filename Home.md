@@ -14,11 +14,10 @@ https://www.netlib.org/utk/papers/outofcore/node4.html
 * If A is real, symmetric, and positive-define, the U = L^T is possible, called Cholesky's factorization. 
 > Note: A matrix A is positive-definite if (x^T)Ax > 0 for any x does not equal to 0.
 
-* Reference
-> 1. https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
+2. Why is pivoting necessary when solving matrices?
+* There exist rounding errors during computer calculations. Dividing a very small value may lead to errors that become uncontrollable. For this reason, we change the rows if we find that the coefficient of x_i is too small.
+* Method
 
-
-2. 為什麼解矩陣需要做 pivoting？
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
 用C語言說明如何做出 CSC 矩陣的 matrix multiply vector (i.e. demo A * x)
 Value-Compressed Sparse Column (VCSC): Sparse Matrix Storage for Redundant Data
@@ -30,3 +29,6 @@ https://www.gnu.org/software/gsl/doc/html/spmatrix.html
 4. 如何用 GMRES解性方程式？FOM 和 GMRES 差異？
 5. iterative method 中 jacobi method 的收斂速度怎麼算？
 6. 如何用數值方法解微分代數方程式(i.e. DAE)？
+
+1. Reference
+> 1. https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
