@@ -15,8 +15,10 @@ https://www.netlib.org/utk/papers/outofcore/node4.html
 > Note: A matrix A is positive-definite if (x^T)Ax > 0 for any x does not equal to 0.
 
 2. Why is pivoting necessary when solving matrices?
-* There exist rounding errors during computer calculations. Dividing a very small value may lead to errors that become uncontrollable. For this reason, we change the rows if we find that the coefficient of x_i is too small.
+* There exist rounding errors during computer calculations. Dividing a very small value may lead to errors that become uncontrollable. For this reason, we change the rows if we find that the coefficient of x_i is too small or is zero.
 * Method
+> * "pivoting": interchange the `i`th row with the pth
+
 
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
 用C語言說明如何做出 CSC 矩陣的 matrix multiply vector (i.e. demo A * x)
