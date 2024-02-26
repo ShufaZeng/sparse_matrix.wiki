@@ -11,7 +11,8 @@ https://www.netlib.org/utk/papers/outofcore/node3.html
 * Left-Looking Algorithm
 https://www.netlib.org/utk/papers/outofcore/node4.html
 > 每次處理 U的一行(column)和 L所對應的一行(column)。如果在處理時，將 U的對角線元素假設為1，這樣的方法稱為 Crout's factorization
-* If A is real, symmetric, and positive-define, the U = L^T is possible, called Cholesky's factorization. Note: A matrix A is positive-definite if (x^T)Ax > 0 for any x does not equal to 0.
+* If A is real, symmetric, and positive-define, the U = L^T is possible, called Cholesky's factorization. 
+> Note: A matrix A is positive-definite if (x^T)Ax > 0 for any x does not equal to 0.
 
 * Reference
 > 1. https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
