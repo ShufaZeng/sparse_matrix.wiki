@@ -17,7 +17,7 @@ https://www.netlib.org/utk/papers/outofcore/node4.html
 2. Why is pivoting necessary when solving matrices?
 * There exist rounding errors during computer calculations. Dividing a very small value may lead to errors that become uncontrollable. For this reason, we change the rows if we find that the coefficient of x_i is too small or is zero.
 * Method
-> * "pivoting": interchange the <ith> row with the pth
+> * "pivoting": interchange the `<ith>` row with the pth
 
 
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
