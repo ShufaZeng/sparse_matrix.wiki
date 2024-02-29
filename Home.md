@@ -43,3 +43,7 @@ https://www.gnu.org/software/gsl/doc/html/spmatrix.html
 
 1. Reference
 > 1. https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
+> 2. Value-Compressed Sparse Column (VCSC): Sparse Matrix Storage for Redundant Data
+https://arxiv.org/pdf/2309.04355.pdf
+> 3. Sparse Matrices
+https://www.gnu.org/software/gsl/doc/html/spmatrix.html
