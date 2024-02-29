@@ -17,7 +17,7 @@ Here are some methods for handling sparse matrices.
 2. Why is pivoting necessary when solving matrices?
 > * There exist rounding errors during computer calculations. Dividing a very small value may lead to errors that become uncontrollable. For this reason, we change the rows if we find that the coefficient of `x_i` is too small or is zero.
 > * Method
-> > (i) "pivoting": interchange the `ith` row with the `pth` row where `p` is the smallest integer > i and `a_pi` does NOT equal to `0`. 
+> > (i) "pivoting": interchange the `ith` row with the `pth` row where `p` is `the smallest integer > i `and `a_pi` does NOT equal to `0`. 
 
 > > (ii) "partial pivoting": choose `p` in such a way that `p` is larger than or equal to `i`. 
 
