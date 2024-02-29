@@ -2,17 +2,17 @@ Welcome to the sparse_matrix wiki!
 Here are some methods for handling sparse matrices.
 
 1. What are the right-looking and left-looking methods for LU decomposition?
-* LU decomposition
-> 我們將一個 A矩陣，分解成下三角矩陣(L)和上三角矩陣(U)的乘積，這件事一定做的到，因為其實這是在考慮一個有 (n^2)個限制條件，(n^2+n)個未知數的問題。我們有 (n^2+n)個未知數，但只有 (n^2)個限制條件，所以我們可以假設其中某n個元素為特定值，以求出其它位置的值。
-* Right-Looking Algorithm(類似 Gaussian Elimination)
-https://www.netlib.org/utk/papers/outofcore/node3.html
-> 每次處理 L的一行(column)和 U所對應的一列(row)。如果在處理時，將 L的對角線元素假設為1，這樣的方法稱為 Doolittle's factorization.
-> > Note: [Theorem] If Gaussian elimination can be performed on the linear system Ax=b without row interchanges, then the matrix A can be factored into A=LU.
-* Left-Looking Algorithm
-https://www.netlib.org/utk/papers/outofcore/node4.html
-> 每次處理 U的一行(column)和 L所對應的一行(column)。如果在處理時，將 U的對角線元素假設為1，這樣的方法稱為 Crout's factorization.
-* If A is real, symmetric, and positive-define, then U = L^T is possible, called Cholesky's factorization. 
-> Note: A matrix A is positive-definite if (x^T)Ax > 0 for any x does not equal to 0.
+> * LU decomposition
+> > 我們將一個 A矩陣，分解成下三角矩陣(L)和上三角矩陣(U)的乘積，這件事一定做的到，因為其實這是在考慮一個有 (n^2)個限制條件，(n^2+n)個未知數的問題。我們有 (n^2+n)個未知數，但只有 (n^2)個限制條件，所以我們可以假設其中某n個元素為特定值，以求出其它位置的值。
+> * Right-Looking Algorithm(類似 Gaussian Elimination)
+> https://www.netlib.org/utk/papers/outofcore/node3.html
+> > 每次處理 L的一行(column)和 U所對應的一列(row)。如果在處理時，將 L的對角線元素假設為1，這樣的方法稱為 Doolittle's factorization.
+> > > Note: [Theorem] If Gaussian elimination can be performed on the linear system Ax=b without row interchanges, then the matrix A can be factored into A=LU.
+> * Left-Looking Algorithm
+> https://www.netlib.org/utk/papers/outofcore/node4.html
+> > 每次處理 U的一行(column)和 L所對應的一行(column)。如果在處理時，將 U的對角線元素假設為1，這樣的方法稱為 Crout's factorization.
+> * If A is real, symmetric, and positive-define, then U = L^T is possible, called Cholesky's factorization. 
+> > Note: A matrix A is positive-definite if (x^T)Ax > 0 for any x does not equal to 0.
 
 2. Why is pivoting necessary when solving matrices?
 * There exist rounding errors during computer calculations. Dividing a very small value may lead to errors that become uncontrollable. For this reason, we change the rows if we find that the coefficient of x_i is too small or is zero.
