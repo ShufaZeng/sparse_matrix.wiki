@@ -30,6 +30,10 @@ Here are some methods for handling sparse matrices.
 > > > Note 2: if we interchange the `i_th` column with the `p_th` column, then the new solution: `(x_1,x_2,...,x_p,...,x_i,...)` 
 
 3. What are the triplet and CSC data structures for sparse matrices? Explain in C how to perform matrix-vector multiplication for a CSC matrix (i.e., demonstrate A * x).
+* Coordinate Storage (COO)
+> The coordinate storage format, also known as triplet format, stores triplets (i,j,x) for each non-zero element of the matrix. This notation means that the element of the matrix A is A_ij = x. The matrix is stored using three arrays of the same length, representing the row indices, column indices, and matrix data. For the reference matrix above, one possible storage format is (row,column,data).
+
+* CSC data structures for sparse matrices
 
 
 4. 如何用 GMRES解性方程式？FOM 和 GMRES 差異？
