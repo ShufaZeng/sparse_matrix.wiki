@@ -37,6 +37,8 @@ Here are some methods for handling sparse matrices.
 > Compressed sparse column storage stores each column of non-zero values in the sparse matrix in a continuous memory block, keeping pointers to beginning of each column in that memory block, and storing the row indices of each non-zero element.
 > The data and row arrays are of length `nnz` and are the same as the COO storage format. The `col_ptr` array has length `N+1`, and `col_ptr[j]` gives the index in data of the start of column `j`. Therefore, the `j-th` column of the matrix is stored in `data[col_ptr[j]], data[col_ptr[j] + 1], …, data[col_ptr[j+1] - 1]`. The last element of `col_ptr` is `nnz`.
 
+* demonstrate A * x
+> 
 
 4. 如何用 GMRES解性方程式？FOM 和 GMRES 差異？
 5. iterative method 中 jacobi method 的收斂速度怎麼算？
