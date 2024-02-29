@@ -19,7 +19,7 @@ Here are some methods for handling sparse matrices.
 > * Method
 > > (i) "pivoting": interchange the `ith` row with the `pth` row where `p` is `the smallest integer > i `and `a_pi` does NOT equal to `0`. 
 
-> > (ii) "partial pivoting": choose `p` in such a way that `p` is larger than or equal to `i`, and a_pi equals to the maximum of a_ji for each j, which is between i and N.
+> > (ii) "partial pivoting": select p such that it is greater than or equal to `i`, and assign `a_pi` to the maximum of `a_ji` for each `j`, where `j` ranges from `i` to `N`, including `i` and `N`.
 
 > > (iii) "partial pivoting": choose `p` in such a way that `p` is larger than or equal to `i`. 
 
