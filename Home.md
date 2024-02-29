@@ -25,7 +25,9 @@ Here are some methods for handling sparse matrices.
 > > > Note: "scaling" is used dor comparison but not really computed. 真正計算時，還是會使用原本的值，scaling只是用來比較要change哪一row。
 
 > > (iv) "maximal pivoting": pivoting not only in rows but also in columns at `ith` step: search for `p`, `q` such that `p`, `q` is greater than or equal to `i` and the absolute value of `a_pq` is assigned to the maximum of the absolute value of `a_jk`, which `i` and `k` range from `i` to `N`, including `i` and `N`.
-> > > Note: interchange the `i_th` row with the `p_th` row, and interchange the `i_th` column with the `p_th` column.
+> > > Note 1: interchange the `i_th` row with the `p_th` row, and interchange the `i_th` column with the `p_th` column.
+
+> > > Note 2: if we interchange the `i_th` column with the `p_th` column, then the new solution: `(x_1,x_2,...,x_p,...,x_i,...)` 
 
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
 用C語言說明如何做出 CSC 矩陣的 matrix multiply vector (i.e. demo A * x)
