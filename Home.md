@@ -19,7 +19,9 @@ Here are some methods for handling sparse matrices.
 > * Method
 > > (i) "pivoting": interchange the `ith` row with the `pth` row where `p` is `the smallest integer > i `and `a_pi` does NOT equal to `0`. 
 
-> > (ii) "partial pivoting": choose `p` in such a way that `p` is larger than or equal to `i`. 
+> > (ii) "partial pivoting": choose `p` in such a way that `p` is larger than or equal to `i`, and a_pi equals to the maximum of a_ji for each j, which is between i and N.
+
+> > (iii) "partial pivoting": choose `p` in such a way that `p` is larger than or equal to `i`. 
 
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
 用C語言說明如何做出 CSC 矩陣的 matrix multiply vector (i.e. demo A * x)
