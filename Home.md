@@ -24,6 +24,9 @@ Here are some methods for handling sparse matrices.
 > > (iii) "scaled pivoting": choose `p` by comparing the relative magnitudes of `a_ji` instead of the absolute magnitude. In other words, select `p` such that it is greater than or equal to `i`. `S_m` is defined as the maximum of the absolute value of `a_mj` for each `j`, where `j` ranges from `i` to `N`, including `i` and `N`. Then, the absolute value of `a_pi` divided by `S_p` is assigned to the maximum of the absolute value of `a_ji` divided by `S_j` for each `j`, where j ranges from `i` to` N`, including `i` and `N`.
 > > > Note: "scaling" is used dor comparison but not really computed. 真正計算時，還是會使用原本的值，scaling只是用來比較要change哪一row。
 
+> > (iv) "maximal pivoting": pivoting not only in rows but also in columns at `ith` step: search for `p`, `q` such that `p`, `q` is greater than or equal to `i` and the absolute value of `a_pq` is assigned to the maximum of the absolute value of `a_jk`, which `i` and `k` range from `i` to `N`, including `i` and `N`.
+> > > Note: interchange the `i_th` row with the `p_th` row, and interchange the `i_th` column with the `p_th` column.
+
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
 用C語言說明如何做出 CSC 矩陣的 matrix multiply vector (i.e. demo A * x)
 Value-Compressed Sparse Column (VCSC): Sparse Matrix Storage for Redundant Data
