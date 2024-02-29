@@ -31,19 +31,15 @@ Here are some methods for handling sparse matrices.
 
 3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
 用C語言說明如何做出 CSC 矩陣的 matrix multiply vector (i.e. demo A * x)
-Value-Compressed Sparse Column (VCSC): Sparse Matrix Storage for Redundant Data
-https://arxiv.org/pdf/2309.04355.pdf
 
-Sparse Matrices
-https://www.gnu.org/software/gsl/doc/html/spmatrix.html
 
 4. 如何用 GMRES解性方程式？FOM 和 GMRES 差異？
 5. iterative method 中 jacobi method 的收斂速度怎麼算？
 6. 如何用數值方法解微分代數方程式(i.e. DAE)？
 
 1. Reference
-> 1. https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
-> 2. Value-Compressed Sparse Column (VCSC): Sparse Matrix Storage for Redundant Data
+> * https://ocw.aca.ntu.edu.tw/ntu-ocw/cou-file/110S101/110S101_CT04L01.pdf
+> * Value-Compressed Sparse Column (VCSC): Sparse Matrix Storage for Redundant Data
 https://arxiv.org/pdf/2309.04355.pdf
-> 3. Sparse Matrices
+> * Sparse Matrices
 https://www.gnu.org/software/gsl/doc/html/spmatrix.html
