@@ -29,8 +29,7 @@ Here are some methods for handling sparse matrices.
 
 > > > Note 2: if we interchange the `i_th` column with the `p_th` column, then the new solution: `(x_1,x_2,...,x_p,...,x_i,...)` 
 
-3. Sparse matrix 的 triplet, CSC 資料結構是什麼? 
-用C語言說明如何做出 CSC 矩陣的 matrix multiply vector (i.e. demo A * x)
+3. What are the triplet and CSC data structures for sparse matrices? Explain in C how to perform matrix-vector multiplication for a CSC matrix (i.e., demonstrate A * x).
 
 
 4. 如何用 GMRES解性方程式？FOM 和 GMRES 差異？
